@@ -1,5 +1,7 @@
 # Data-Modelling
-Data modeling in erwin is the process of designing, visualizing, and managing data structures for databases and data warehouses using the erwin Data Modeler software
+Data modeling in erwin is the process of designing, visualizing, and managing data structures for databases and data warehouses using the erwin Data Modeler software.
+
+Data modeling is the process of creating a visual representation or a blueprint that helps different stakeholders generate a unified view of the organization's data. It begins with conceptual data modeling, where you create a high-level, abstract representation of your data entities, attributes, and relationships with inputs from business users. 
 
 
 ## Three Levels of Models:
